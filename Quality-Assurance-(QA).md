@@ -1,1 +1,1 @@
-Esta página é dedicada ao QA (Garantia de Qualidade). Aqui discutimos práticas, processos e ferramentas relacionadas à qualidade de software.
+Esta página é dedicada a área de QA (Quality Assurance). Aqui discutimos práticas, processos e ferramentas relacionadas à qualidade de software.
