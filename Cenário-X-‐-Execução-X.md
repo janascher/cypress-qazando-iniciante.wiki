@@ -1,4 +1,5 @@
 # Título da subtarefa: Cenário X - Execução X
+> Em tipo de item no Jira, selecionar "Execução de Teste"
 
 # **STATUS: APROVADO / REPROVADO / ANULADO**
 
