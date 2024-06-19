@@ -1,1 +1,1 @@
-exemplo
+Esta página é dedicada ao QA (Garantia de Qualidade). Aqui discutimos práticas, processos e ferramentas relacionadas à qualidade de software.
