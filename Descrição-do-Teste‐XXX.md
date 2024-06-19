@@ -1,8 +1,8 @@
-# **Título da subtarefa no Jira:** Descrição do Teste WEB-XXX (número do card da tarefa)
+# **Título da subtarefa no Jira:** Descrição do Teste-XXX (número do card da tarefa)
 > Em tipo de item no Jira, selecionar "Descrição de Teste"
 
 ## _Ambiente:_
-_Especifique o ambiente de teste, como desenvolvimento ou produção. Tools e quaisquer recursos externos._
+_Especifique o ambiente de teste, como desenvolvimento, teste ou produção. Quaisquer recursos externos._
 
 
 ## _Preparação e configuração do ambiente:_
