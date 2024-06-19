@@ -14,7 +14,7 @@ _Descreva o contexto em que o teste foi realizado. Isso inclui informações com
 ## **Dados de teste:**
 _Especifique todas as informações que foram utilizadas durante a execução do teste. Isso pode incluir arquivos específicos, links de documentos relevantes, etc._
 
-- **__sped_id:__** _(para o Start)_
+- **__sped_id:__** _(necessário para o Start)_
 
 ## _Execução:_
 _Descreva em detalhes como o teste foi executado, quais resultados foram obtidos e se eles estavam de acordo com o esperado. Inclua todos os problemas encontrados e quaisquer notas adicionais relevantes para a execução do teste._
